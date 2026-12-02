@@ -488,3 +488,42 @@ html[data-theme=dark] .cta-box{background:var(--paper);}
     padding: 28px 24px;
   }
 }
+
+
+
+/* Mobile navigation improvements */
+@media (max-width: 1040px){
+
+  .tabs{
+    padding: 8px 20px 16px;
+    gap: 0;
+  }
+
+  .tab-btn{
+    width: 100%;
+    min-height: 48px;
+    padding: 15px 4px;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    flex-shrink: 0;
+  }
+
+  .tab-btn:last-child{
+    border-bottom: 0;
+  }
+
+  .tab-btn[aria-selected="true"]{
+    font-weight: 700;
+    color: var(--ink);
+    padding-left: 14px;
+    box-shadow: inset 3px 0 0 var(--amber);
+  }
+
+  .tab-btn::after{
+    display: none;
+  }
+
+}
