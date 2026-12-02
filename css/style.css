@@ -479,3 +479,12 @@ html[data-theme=dark] .cta-box{background:var(--paper);}
 .arch-arrow{font-size:17px;}
 .architecture .system-note{color:#c0d3d4;line-height:1.45;}
 @media(max-width:560px){.architecture-stages{grid-template-columns:1fr;gap:8px;}.arch-arrow{transform:rotate(90deg);}.arch-stage h4{font-size:12px;}.arch-node{font-size:14px;}.arch-node small{font-size:12px;}}
+
+
+/* Contact box - mobile responsiveness */
+@media (max-width: 760px){
+  .cta-box{
+    width: calc(100% - 32px);
+    padding: 28px 24px;
+  }
+}
