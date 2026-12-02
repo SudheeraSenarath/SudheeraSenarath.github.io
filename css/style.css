@@ -242,7 +242,7 @@ h2.section-title{ font-size: clamp(28px, 3.2vw, 40px); line-height: 1.1; letter-
 
 /* closing call to action */
 .cta{ padding: 88px 0; }
-.cta-box{ display: grid; grid-template-columns: minmax(0, 1.4fr) auto; gap: 40px; align-items: center; }
+.cta-box{ display: grid;  grid-template-columns: minmax(0, 1.4fr) auto;  gap: 40px;  align-items: center;  padding: 32px 40px;  border-radius: 18px; }
 .cta h2{ font-size: clamp(26px, 2.8vw, 36px); line-height: 1.12; letter-spacing: -0.02em; font-weight: 700; margin-bottom: 12px; max-width: 20em; }
 .cta p{ max-width: 34em; }
 .cta-actions{ display: flex; flex-wrap: wrap; gap: 12px; }
@@ -479,3 +479,12 @@ html[data-theme=dark] .cta-box{background:var(--paper);}
 .arch-arrow{font-size:17px;}
 .architecture .system-note{color:#c0d3d4;line-height:1.45;}
 @media(max-width:560px){.architecture-stages{grid-template-columns:1fr;gap:8px;}.arch-arrow{transform:rotate(90deg);}.arch-stage h4{font-size:12px;}.arch-node{font-size:14px;}.arch-node small{font-size:12px;}}
+
+
+/* Contact box - mobile responsiveness */
+@media (max-width: 760px){
+  .cta-box{
+    width: calc(100% - 32px);
+    padding: 28px 24px;
+  }
+}
